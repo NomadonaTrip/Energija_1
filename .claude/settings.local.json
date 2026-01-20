@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:emitra.framer.website)",
+      "WebFetch(domain:energija.com.ng)"
+    ]
+  }
+}
